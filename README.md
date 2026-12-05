@@ -1,2 +1,7 @@
-# hangman-game26
-Hangman Game is a Python and Tkinter desktop game where players guess a hidden ICT word one letter at a time using an on-screen A-Z keyboard. Each wrong guess draws a part of the hanged man, and the player wins by finding the word before the sixth mistake.
+Hangman Game is a desktop game built in Python using the Tkinter library. It is designed to help students practise ICT vocabulary in a fun, interactive way. The game starts with a title screen and a START button. When the player clicks START, it randomly picks one word from a built-in list of 18 ICT terms, such as "network", "router", "algorithm" and "database". The word appears as blank spaces, one for each letter.
+
+The player guesses by clicking letters on an on-screen A-Z keyboard. A correct letter is revealed in every position where it appears in the word, and its button turns green. A wrong letter turns its button red, costs the player one of six lives, and adds a part of the hanged man to the gallows drawing: head, body, left arm, right arm, left leg, then right leg. Each letter can only be used once, because its button is disabled after it is clicked. A lives counter of hearts shows how many mistakes remain.
+
+The game ends in one of two ways. If the player finds every letter, a "YOU WIN" message appears. If the sixth wrong guess is made, a "GAME OVER" message appears and the hidden word is revealed. In both cases all the letter buttons are disabled and a PLAY AGAIN button appears, which starts a new round with a fresh random word.
+
+Technically, the program uses a Tkinter window with a Canvas for the drawing and Button widgets for the keyboard. It uses the random module for word selection, and a few functions handle the game logic: guess(), update_display(), draw_hangman(), start_game() and end_game(). It runs offline, needs no database, and collects no personal data.
